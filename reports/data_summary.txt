@@ -1,0 +1,14 @@
+============================================================
+PHISHING DETECTION - DATA SUMMARY REPORT
+============================================================
+
+Dataset Size: 100 samples
+Number of Features: 34
+
+Class Distribution:
+  Legitimate: 23 (23.0%)
+  Phishing: 77 (77.0%)
+
+Feature Statistics:
+  Total features: 34
+  Missing values: 0

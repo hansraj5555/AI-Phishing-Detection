@@ -1,0 +1,46 @@
+======================================================================
+PHISHING DETECTION - MODEL TRAINING REPORT
+======================================================================
+
+Generated: 2025-11-02 15:43:20
+
+Dataset Information:
+  Total samples: 100
+  Training samples: 80
+  Test samples: 20
+  Number of features: 34
+  Phishing samples: 77 (77.0%)
+  Legitimate samples: 23 (23.0%)
+
+======================================================================
+MODEL PERFORMANCE COMPARISON
+======================================================================
+
+Random Forest:
+  Accuracy:  0.9500
+  Precision: 0.9375
+  Recall:    1.0000
+  F1-Score:  0.9677
+  ROC-AUC:   1.0000
+  CV F1:     0.9840 (+/- 0.0196)
+
+  Confusion Matrix:
+    TN=   4  FP=   1
+    FN=   0  TP=  15
+
+XGBoost:
+  Accuracy:  0.9500
+  Precision: 1.0000
+  Recall:    0.9333
+  F1-Score:  0.9655
+  ROC-AUC:   0.9867
+  CV F1:     0.9144 (+/- 0.0287)
+
+  Confusion Matrix:
+    TN=   5  FP=   0
+    FN=   1  TP=  14
+
+======================================================================
+BEST MODEL: Random Forest
+F1-Score: 0.9677
+======================================================================
